@@ -1,0 +1,6 @@
+plugins { id "com.android.application" }
+android {
+    namespace "tr.zx.vault"
+    compileSdk 35
+    defaultConfig { applicationId "tr.zx.vault"; minSdk 26; targetSdk 34; versionCode 1; versionName "1.0" }
+}
